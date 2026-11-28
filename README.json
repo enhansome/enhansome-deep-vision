@@ -21,7 +21,7 @@
                 "open_issues": 1977,
                 "owner": "pjreddie",
                 "repo": "darknet",
-                "stars": 26524,
+                "stars": 26522,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:02:36.357Z"
@@ -401,7 +401,7 @@
                 "open_issues": 318,
                 "owner": "jcjohnson",
                 "repo": "neural-style",
-                "stars": 18267,
+                "stars": 18268,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:02:36.357Z"
@@ -713,7 +713,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T23:36:23.136Z",
+    "last_updated": "2026-11-28T22:11:02.691Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of deep learning resources for computer vision ",
