@@ -401,7 +401,7 @@
                 "open_issues": 318,
                 "owner": "jcjohnson",
                 "repo": "neural-style",
-                "stars": 18268,
+                "stars": 18267,
                 "topics": []
               },
               "first_seen": "2026-08-29T00:02:36.357Z"
@@ -435,7 +435,7 @@
                 "open_issues": 11,
                 "owner": "mpatacchiola",
                 "repo": "deepgaze",
-                "stars": 1890,
+                "stars": 1891,
                 "topics": [
                   "cnn",
                   "color-detection",
@@ -594,7 +594,7 @@
                     "open_issues": 54,
                     "owner": "rbgirshick",
                     "repo": "rcnn",
-                    "stars": 2416,
+                    "stars": 2415,
                     "topics": []
                   },
                   "first_seen": "2026-08-29T00:02:36.357Z"
@@ -643,7 +643,7 @@
                     "open_issues": 154,
                     "owner": "nagadomi",
                     "repo": "waifu2x",
-                    "stars": 28238,
+                    "stars": 28237,
                     "topics": [
                       "super-resolution",
                       "torch",
@@ -713,7 +713,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T05:56:31.762Z",
+    "last_updated": "2026-12-02T13:09:26.355Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of deep learning resources for computer vision ",
